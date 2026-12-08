@@ -5,9 +5,16 @@ Changelog
 [Unreleased]
 ------------
 
+3.1.5 (2026-12-08)
+------------------
+
+[Full Changelog](https://github.com/contao-bootstrap/grid/compare/3.1.4...3.1.5)
+
+### Fixed
+
  - Grid wrapper migration created element groups with a wrong parent id, because the affected row count
-   of the `INSERT` was used as the new record id instead of the last insert id
- - Make Size index migration skip instead of throw when the `tl_theme` table does not exist
+   of the `INSERT` was used as the new record id instead of the last insert id (#85)
+ - Make Size index migration skip instead of throw when the `tl_theme` table does not exist (#85)
 
 ### Changed
 
