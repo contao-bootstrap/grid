@@ -15,6 +15,15 @@
                 <referencedClass name="Symfony\Component\Security\Core\Security"/>
             </errorLevel>
         </DeprecatedClass>
+        <DeprecatedMethod>
+            <errorLevel type="suppress">
+                <!--
+                    listTableColumns() is deprecated in DBAL 4 in favor of introspectTableColumnsByUnquotedName().
+                    The replacement is not available in DBAL 3, so suppressed for compatibility.
+                -->
+                <referencedMethod name="Doctrine\DBAL\Schema\AbstractSchemaManager::listTableColumns"/>
+            </errorLevel>
+        </DeprecatedMethod>
         <UndefinedMagicPropertyFetch>
             <errorLevel type="suppress">
                 <referencedProperty name="Contao\DataContainer::$activeRecord"/>
