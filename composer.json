@@ -36,9 +36,9 @@
     "contao-bootstrap/core": "^3.0",
     "contao-community-alliance/meta-palettes": "^2.0",
     "contao/core-bundle": "^5.3",
-    "doctrine/dbal": "^3.4 || ^4.0",
+    "doctrine/dbal": "^3.10 || ^4.0",
     "mvo/contao-group-widget": "^1.4",
-    "netzmacht/contao-toolkit": "^3.8 || ^4.0",
+    "netzmacht/contao-toolkit": "^4.0",
     "symfony/config": "^6.4 || ^7.4",
     "symfony/dependency-injection": "^6.4 || ^7.4",
     "symfony/http-foundation": "^6.4 || ^7.4",
@@ -54,7 +54,8 @@
   },
   "conflict": {
     "contao/manager-plugin": "<2.1 || >= 3.0",
-    "netzmacht/contao-bootstrap": "*"
+    "netzmacht/contao-bootstrap": "*",
+    "terminal42/escargot": "1.6.0"
   },
   "suggest": {
     "contao/news-bundle": "Use grid in news list and news archive modules"

@@ -5,8 +5,6 @@ Changelog
 [Unreleased]
 ------------
 
-### Fixed
-
  - Grid wrapper migration created element groups with a wrong parent id, because the affected row count
    of the `INSERT` was used as the new record id instead of the last insert id
  - Make Size index migration skip instead of throw when the `tl_theme` table does not exist
@@ -15,8 +13,25 @@ Changelog
 
  - Changed `array_merge()` in a loop, which is a resource greedy construction, to `array_push()` as a minor improvement
 
+3.1.4 (2026-12-08)
+------------------
+
+[Full Changelog](https://github.com/contao-bootstrap/grid/compare/3.1.3...3.1.4)
+
+### Changed
+
+ - Require netzmacht/contao-toolkit ^4.0.
+ - Raise the minimum version of doctrine/dbal 3 to 3.10.
+
+### Fixed
+
+ - Conflict with terminal42/escargot 1.6.0, which requires the Composer plugin terminal42/contao-build-tools
+   and aborts the installation.
+
 3.1.3 (2026-08-19)
 ------------------
+
+[Full Changelog](https://github.com/contao-bootstrap/grid/compare/3.1.2...3.1.3)
 
 ### Changed
 
@@ -26,6 +41,25 @@ Changelog
 
  - Pass an array to `AbstractSchemaManager::tablesExist()` when creating dynamic grid size columns,
    as passing a string was removed in `doctrine/dbal` 4
+
+3.1.2 (2026-08-13)
+------------------
+
+[Full Changelog](https://github.com/contao-bootstrap/grid/compare/3.1.1...3.1.2)
+
+### Fixed
+
+ - Fix exception due to invalid Contao record retrieval in the content listener.
+
+3.1.1 (2026-06-29)
+------------------
+
+[Full Changelog](https://github.com/contao-bootstrap/grid/compare/3.1.0...3.1.1)
+
+### Fixed
+
+ - Ensure parent element detection in element groups (#78).
+ - Add `primary` property to the `bs_grid` button in the theme configuration.
 
 3.1.0 (2026-06-05)
 ------------------
