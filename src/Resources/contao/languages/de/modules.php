@@ -16,3 +16,5 @@ $GLOBALS['TL_LANG']['CTE']['bs_grid_gallery']['1']  = 'Galerie mit Bootstrap-Gri
 $GLOBALS['TL_LANG']['FMD']['bs_grid']['0']          = 'Grid';
 $GLOBALS['TL_LANG']['FMD']['bs_grid']['1']          = 'Bootstrap Grid-Modul.';
 $GLOBALS['TL_LANG']['MOD']['tl_bs_grid']            = 'Grid-Definitionen';
+
+$GLOBALS['TL_LANG']['MSC']['bs_grid_preview_not_found'] = 'Grid-Definition nicht gefunden.';

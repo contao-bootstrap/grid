@@ -1,7 +1,41 @@
 {% trans_default_domain 'contao_modules' %}
 
+{% if preview is not defined or (preview is null and not preview_error) %}
 <div class="tl_gray">
   <span class="upper">### {{ ('CTE.bootstrap')|trans }}: {{ ('CTE.' ~ type ~ '.0')|trans }} ###</span>
   <br>
   <span style="color: {{ color }}">{{ title }}</span>
 </div>
+{% else %}
+<div class="bs-preview"{% if preview_interactive %} data-bs-preview="grid" data-bs-preview-grid="{{ data.id }}"{% endif %}>
+  <div class="tl_gray">
+    <span class="upper">### {{ ('CTE.bootstrap')|trans }}: {{ ('CTE.' ~ type ~ '.0')|trans }} ###</span>
+    <br>
+    <span style="color: {{ color }}">{{ title }}</span>
+    {% if preview_error %}
+      <br><span class="tl_red">{{ 'MSC.bs_grid_preview_not_found'|trans }}</span>
+    {% else %}
+      <br>
+      <small>
+        {{ preview_size }}{% if preview_source_size != preview_size %} (erbt von {{ preview_source_size }}){% endif %}
+        &middot; {{ preview.columns }}
+      </small>
+    {% endif %}
+  </div>
+
+  {% if not preview_error %}
+    <div class="bs-preview-grid" style="grid-template-columns: repeat({{ preview.columns }}, minmax(0, 1fr))">
+      {% for cell in preview_cells %}
+        {% if cell.offset > 0 %}
+          <div class="bs-preview-offset" style="grid-column: {{ cell.start - cell.offset }} / span {{ cell.offset }}; grid-row: {{ cell.row }}"></div>
+        {% endif %}
+        <div class="bs-preview-cell" style="grid-column: {{ cell.start }} / span {{ cell.span }}; grid-row: {{ cell.row }}">
+          {% if fragments_by_id[cell.contentId] is defined %}
+            {{ bs_preview_child(fragments_by_id[cell.contentId]) }}
+          {% endif %}
+        </div>
+      {% endfor %}
+    </div>
+  {% endif %}
+</div>
+{% endif %}
