@@ -44,6 +44,29 @@ final class GridPreviewDataFactoryTest extends TestCase
         self::assertSame([12, 12], $this->spans($data->layouts['xs']));
     }
 
+    public function testDoesNotFallBackToTheSizesOfTheGrid(): void
+    {
+        $data = $this->factory(
+            ['sizes' => ['md'], 'mdSize' => [$this->col('6'), $this->col('6')]],
+            ['columns' => 12, 'sizes' => [], 'defaultSize' => null],
+        )->create(1, [1, 2]);
+
+        self::assertSame(['xs'], $data->sizes);
+        self::assertSame([], $data->definedSizes);
+    }
+
+    public function testGridWithOnlyXsInheritsFromXsAtLargerSize(): void
+    {
+        $data = $this->factory(
+            ['sizes' => ['xs'], 'xsSize' => [$this->col('6'), $this->col('6')]],
+            ['columns' => 12, 'sizes' => ['xs', 'sm', 'md', 'lg', 'xl', 'xxl'], 'defaultSize' => 'lg'],
+        )->create(1, [1, 2]);
+
+        self::assertSame('lg', $data->defaultSize);
+        self::assertSame('xs', $data->sourceSize['lg']);
+        self::assertSame([6, 6], $this->spans($data->layouts['lg']));
+    }
+
     public function testUndefinedDefaultSizeUsesNextSmallerDefinition(): void
     {
         $data = $this->factory(

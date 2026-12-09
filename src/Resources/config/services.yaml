@@ -89,6 +89,7 @@ services:
     class: ContaoBootstrap\Grid\Preview\ModelGridPreviewSource
     arguments:
       - '@netzmacht.contao_toolkit.repository_manager'
+      - '%contao_bootstrap.config%'
 
   contao_bootstrap.grid.preview.data_factory:
     class: ContaoBootstrap\Grid\Preview\GridPreviewDataFactory

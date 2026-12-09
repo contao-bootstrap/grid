@@ -44,7 +44,8 @@ final class GridPreviewDataFactory
         }
 
         $gridSizes = is_array($row['sizes'] ?? null) ? array_values($row['sizes']) : [];
-        $sizes     = $theme['sizes'] !== [] ? $theme['sizes'] : $gridSizes;
+        // The theme sizes are already resolved against the bundle config. The sizes of the grid itself are no source.
+        $sizes = $theme['sizes'];
         if ($sizes === []) {
             // Without any size Bootstrap's mobile first base applies: a single full width pseudo size.
             $sizes = [self::FALLBACK_SIZE];
