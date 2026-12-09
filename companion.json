@@ -11,7 +11,7 @@
     },
     "phpcq": {
       "plugins": {
-        "phpunit": false,
+        "phpunit": true,
         "rector": false
       },
       "presets": {
