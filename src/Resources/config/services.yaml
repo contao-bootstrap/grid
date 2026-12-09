@@ -80,3 +80,17 @@ services:
       - '%contao_bootstrap.grid.enable_wrapper_migration%'
     tags:
       - { name: 'contao.migration' }
+
+  contao_bootstrap.grid.preview.layout_calculator:
+    class: ContaoBootstrap\Grid\Preview\GridLayoutCalculator
+
+  contao_bootstrap.grid.preview.source:
+    class: ContaoBootstrap\Grid\Preview\ModelGridPreviewSource
+    arguments:
+      - '@netzmacht.contao_toolkit.repository_manager'
+
+  contao_bootstrap.grid.preview.data_factory:
+    class: ContaoBootstrap\Grid\Preview\GridPreviewDataFactory
+    arguments:
+      - '@contao_bootstrap.grid.preview.source'
+      - '@contao_bootstrap.grid.preview.layout_calculator'

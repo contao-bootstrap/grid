@@ -67,6 +67,11 @@
       "ContaoBootstrap\\Grid\\": "src/"
     }
   },
+  "autoload-dev": {
+    "psr-4": {
+      "ContaoBootstrap\\Grid\\Tests\\": "tests/"
+    }
+  },
   "config": {
     "allow-plugins": {
       "contao-components/installer": true,
