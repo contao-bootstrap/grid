@@ -7,7 +7,7 @@
   <span style="color: {{ color }}">{{ title }}</span>
 </div>
 {% else %}
-<div class="bs-preview"{% if preview_interactive %} data-bs-preview="grid" data-bs-preview-grid="{{ data.id }}"{% endif %}>
+<div class="bs-preview" data-bs-preview="grid" data-bs-preview-grid="{{ data.id }}">
   <div class="tl_gray">
     <span class="upper">### {{ ('CTE.bootstrap')|trans }}: {{ ('CTE.' ~ type ~ '.0')|trans }} ###</span>
     <br>
@@ -17,7 +17,7 @@
     {% else %}
       <br>
       <small>
-        {{ preview_size }}{% if preview_source_size != preview_size %} (erbt von {{ preview_source_size }}){% endif %}
+        {{ preview_size }}{% if preview_source_size != preview_size %} ({{ 'MSC.bs_preview_inherits'|trans({'%size%': preview_source_size}) }}){% endif %}
         &middot; {{ preview.columns }}
       </small>
     {% endif %}

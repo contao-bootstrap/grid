@@ -96,6 +96,10 @@ services:
       - '@contao_bootstrap.grid.preview.source'
       - '@contao_bootstrap.grid.preview.layout_calculator'
 
+  ContaoBootstrap\Grid\Preview\GridPreviewDataFactory:
+    alias: contao_bootstrap.grid.preview.data_factory
+    public: true
+
   contao_bootstrap.grid.preview.schema_builder:
     class: ContaoBootstrap\Grid\Preview\GridSchemaBuilder
     arguments:

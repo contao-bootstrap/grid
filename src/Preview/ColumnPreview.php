@@ -6,7 +6,7 @@ namespace ContaoBootstrap\Grid\Preview;
 
 final readonly class ColumnPreview
 {
-    /** @param int|string $width Number of columns, 'auto' or 'variable'. */
+    /** @param int|string $width Number of columns, 'auto' (equal width, `col`) or 'variable' (content width, `col-auto`). */
     public function __construct(
         public int|string $width,
         public int $offset = 0,

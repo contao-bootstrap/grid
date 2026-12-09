@@ -15,6 +15,7 @@ use function is_numeric;
 final class GridPreviewDataFactory
 {
     private const DEFAULT_COLUMNS = 12;
+    private const FALLBACK_SIZE   = 'xs';
 
     public function __construct(
         private readonly GridPreviewSource $source,
@@ -44,9 +45,14 @@ final class GridPreviewDataFactory
 
         $gridSizes = is_array($row['sizes'] ?? null) ? array_values($row['sizes']) : [];
         $sizes     = $theme['sizes'] !== [] ? $theme['sizes'] : $gridSizes;
-        $default   = $theme['defaultSize'];
+        if ($sizes === []) {
+            // Without any size Bootstrap's mobile first base applies: a single full width pseudo size.
+            $sizes = [self::FALLBACK_SIZE];
+        }
+
+        $default = $theme['defaultSize'];
         if ($default === null || ! in_array($default, $sizes, true)) {
-            $default = $sizes[0] ?? 'xs';
+            $default = $sizes[0];
         }
 
         $definitions = [];

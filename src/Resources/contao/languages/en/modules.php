@@ -21,3 +21,5 @@ $GLOBALS['TL_LANG']['FMD']['bs_grid'][1] = 'Bootstrap Grid module.';
 $GLOBALS['TL_LANG']['MOD']['tl_bs_grid'] = 'Grid definitions';
 
 $GLOBALS['TL_LANG']['MSC']['bs_grid_preview_not_found'] = 'Grid definition not found.';
+
+$GLOBALS['TL_LANG']['MSC']['bs_preview_inherits'] = 'inherits from %size%';
