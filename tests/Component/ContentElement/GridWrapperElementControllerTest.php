@@ -6,7 +6,7 @@ namespace ContaoBootstrap\Grid\Tests\Component\ContentElement;
 
 use Contao\CoreBundle\Fragment\Reference\ContentElementReference;
 use ContaoBootstrap\Core\Preview\PreviewMode;
-use ContaoBootstrap\Core\Preview\PreviewSizeResolver;
+use ContaoBootstrap\Grid\Preview\PreviewSizeResolver;
 use ContaoBootstrap\Grid\Preview\GridLayoutCalculator;
 use ContaoBootstrap\Grid\Preview\GridPreviewDataFactory;
 use ContaoBootstrap\Grid\Preview\GridPreviewSource;

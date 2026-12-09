@@ -6,7 +6,6 @@ namespace ContaoBootstrap\Grid\Preview;
 
 use Contao\CoreBundle\Fragment\Reference\ContentElementReference;
 use ContaoBootstrap\Core\Preview\PreviewMode;
-use ContaoBootstrap\Core\Preview\PreviewSizeResolver;
 use ContaoBootstrap\Grid\Exception\GridNotFound;
 
 use function array_keys;
