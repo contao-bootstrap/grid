@@ -8,20 +8,16 @@
 </div>
 {% else %}
 <div class="bs-preview" data-bs-preview="grid" data-bs-preview-grid="{{ data.id }}">
-  <div class="tl_gray">
-    <span class="upper">### {{ ('CTE.bootstrap')|trans }}: {{ ('CTE.' ~ type ~ '.0')|trans }} ###</span>
-    <br>
-    <span style="color: {{ color }}">{{ title }}</span>
-    {% if preview_error %}
-      <br><span class="tl_red">{{ 'MSC.bs_grid_preview_not_found'|trans }}</span>
-    {% else %}
-      <br>
+  {% if preview_error %}
+    <div class="tl_red">{{ 'MSC.bs_grid_preview_not_found'|trans }}</div>
+  {% else %}
+    <div class="bs-preview-meta tl_gray">
       <small>
         {{ preview_size }}{% if preview_source_size != preview_size %} ({{ 'MSC.bs_preview_inherits'|trans([preview_source_size]) }}){% endif %}
         &middot; {{ preview.columns }}
       </small>
-    {% endif %}
-  </div>
+    </div>
+  {% endif %}
 
   {% if not preview_error %}
     <div class="bs-preview-grid" style="grid-template-columns: repeat({{ preview.columns }}, minmax(0, 1fr))">
