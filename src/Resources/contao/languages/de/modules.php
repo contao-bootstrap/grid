@@ -19,4 +19,4 @@ $GLOBALS['TL_LANG']['MOD']['tl_bs_grid']            = 'Grid-Definitionen';
 
 $GLOBALS['TL_LANG']['MSC']['bs_grid_preview_not_found'] = 'Grid-Definition nicht gefunden.';
 
-$GLOBALS['TL_LANG']['MSC']['bs_preview_inherits'] = 'erbt von %size%';
+$GLOBALS['TL_LANG']['MSC']['bs_preview_inherits'] = 'erbt von %s';

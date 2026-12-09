@@ -17,7 +17,7 @@
     {% else %}
       <br>
       <small>
-        {{ preview_size }}{% if preview_source_size != preview_size %} ({{ 'MSC.bs_preview_inherits'|trans({'%size%': preview_source_size}) }}){% endif %}
+        {{ preview_size }}{% if preview_source_size != preview_size %} ({{ 'MSC.bs_preview_inherits'|trans([preview_source_size]) }}){% endif %}
         &middot; {{ preview.columns }}
       </small>
     {% endif %}
