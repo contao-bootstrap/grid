@@ -8,6 +8,7 @@ use Contao\ContentModel;
 use Contao\CoreBundle\Controller\ContentElement\AbstractContentElementController;
 use Contao\CoreBundle\DependencyInjection\Attribute\AsContentElement;
 use Contao\CoreBundle\Twig\FragmentTemplate;
+use ContaoBootstrap\Core\Attribute\AsPreviewContainer;
 use ContaoBootstrap\Core\Helper\ColorRotate;
 use ContaoBootstrap\Grid\Exception\GridNotFound;
 use ContaoBootstrap\Grid\GridIterator;
@@ -20,6 +21,7 @@ use Symfony\Component\HttpFoundation\Response;
 use function array_values;
 
 /** @psalm-suppress PropertyNotSetInConstructor */
+#[AsPreviewContainer('bs_grid_wrapper')]
 #[AsContentElement('bs_grid_wrapper', 'bs_grid', nestedFragments: true)]
 final class GridWrapperElementController extends AbstractContentElementController
 {

@@ -19,8 +19,6 @@ services:
       - '@contao_bootstrap.grid.grid_provider'
       - '@contao_bootstrap.core.helper.color_rotate'
       - '@contao_bootstrap.grid.preview.schema_builder'
-    tags:
-      - { name: contao_bootstrap.preview_container, type: bs_grid_wrapper }
 
   ContaoBootstrap\Grid\Component\ContentElement\GalleryElementController:
     arguments:
