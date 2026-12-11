@@ -48,6 +48,7 @@ final class GridWrapperElementController extends AbstractContentElementControlle
 
             if ($schema !== null) {
                 $GLOBALS['TL_CSS'][] = 'bundles/contaobootstrapcore/css/preview.css|static';
+                $GLOBALS['TL_CSS'][] = 'bundles/contaobootstrapgrid/css/preview.css|static';
 
                 foreach ($schema as $key => $value) {
                     $template->set($key, $value);
