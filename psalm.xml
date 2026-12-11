@@ -22,6 +22,11 @@
                     The replacement is not available in DBAL 3, so suppressed for compatibility.
                 -->
                 <referencedMethod name="Doctrine\DBAL\Schema\AbstractSchemaManager::listTableColumns"/>
+                <!--
+                    Table::addColumn() is deprecated in DBAL 4 in favor of the TableEditor.
+                    The replacement is not available in DBAL 3, so suppressed for compatibility.
+                -->
+                <referencedMethod name="Doctrine\DBAL\Schema\Table::addColumn"/>
             </errorLevel>
         </DeprecatedMethod>
         <InternalMethod>

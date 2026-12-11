@@ -37,6 +37,7 @@
     "contao-community-alliance/meta-palettes": "^2.0",
     "contao/core-bundle": "^5.3",
     "doctrine/dbal": "^3.10 || ^4.0",
+    "doctrine/orm": "^2.17 || ^3.0",
     "mvo/contao-group-widget": "^1.4",
     "netzmacht/contao-toolkit": "^4.0",
     "symfony/config": "^6.4 || ^7.4",

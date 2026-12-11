@@ -8,6 +8,14 @@ Changelog
 ### Changed
 
  - Require PHP ^8.3 and contao-bootstrap/core ^3.3
+ - Require `doctrine/orm` for the schema listener
+
+### Fixed
+
+ - The database update dropped the dynamic grid size columns over and over again, if the DCA extract cache was built
+   before the `tl_bs_grid` table existed. The size columns are now added to the database schema directly
+   ([contao-bootstrap/bundle#23](https://github.com/contao-bootstrap/bundle/issues/23))
+
 
 3.1.5 (2026-12-08)
 ------------------
