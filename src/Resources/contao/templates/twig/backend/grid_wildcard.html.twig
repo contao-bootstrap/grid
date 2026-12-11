@@ -20,7 +20,7 @@
   {% endif %}
 
   {% if not preview_error %}
-    <div class="bs-preview-grid" style="grid-template-columns: repeat({{ preview.columns }}, minmax(0, 1fr))">
+    <div class="bs-preview-grid" style="--bs-preview-columns: {{ preview.columns }}">
       {% for cell in preview_cells %}
         {% if cell.offset > 0 %}
           <div class="bs-preview-offset" style="grid-column: {{ cell.start - cell.offset }} / span {{ cell.offset }}; grid-row: {{ cell.row }}"></div>
