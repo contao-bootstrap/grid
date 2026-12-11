@@ -1,0 +1,161 @@
+/* Notice about the backend view extension. Uses the Contao backend variables, so it works in dark mode, too. */
+.bs-teaser {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px 28px;
+    /* Aligned with the listing, which has a horizontal padding of 15px. */
+    margin: 0 15px 18px;
+    padding: 16px 52px 16px 18px;
+    background: var(--content-bg);
+    border: 2px solid var(--contao);
+    border-radius: var(--border-radius);
+    color: var(--text);
+}
+
+/* Contao < 5.7 shows the notice as message, which already has a horizontal margin. */
+.tl_message .bs-teaser {
+    margin: 0 0 18px;
+}
+
+.bs-teaser-body {
+    flex: 1 1 420px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+}
+
+.bs-teaser-claim {
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--gray);
+}
+
+.bs-teaser-title {
+    margin: 0;
+    font-size: 1.0625rem;
+    font-weight: 600;
+}
+
+.bs-teaser-text {
+    margin: 0;
+    max-width: 640px;
+    line-height: 1.55;
+}
+
+.bs-teaser-button {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+    margin-top: 8px;
+    padding: 0 14px;
+    border: 2px solid var(--contao);
+    border-radius: var(--border-radius);
+    background: var(--content-bg);
+    color: var(--text);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.bs-teaser-button:hover,
+.bs-teaser-button:focus {
+    background: var(--form-button-hover);
+    color: var(--text);
+}
+
+.bs-teaser-figure {
+    flex: 0 0 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 10px;
+    background: var(--panel-bg);
+    border: 1px solid var(--border);
+    border-radius: var(--border-radius);
+}
+
+.bs-teaser-sizes {
+    display: flex;
+    gap: 4px;
+}
+
+.bs-teaser-sizes span {
+    padding: 1px 7px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--content-bg);
+    color: var(--gray);
+    font-size: 0.625rem;
+}
+
+.bs-teaser-sizes .active {
+    border: 2px solid var(--contao);
+    color: var(--text);
+    font-weight: 600;
+}
+
+.bs-teaser-grid {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: 3px;
+}
+
+.bs-teaser-grid span {
+    height: 20px;
+    background: var(--content-bg);
+    border: 1px solid var(--border);
+    border-radius: 3px;
+}
+
+.bs-teaser-grid .tall { height: 32px; }
+.bs-teaser-grid .span-2 { grid-column: span 2; }
+.bs-teaser-grid .span-4 { grid-column: span 4; }
+.bs-teaser-grid .span-6 { grid-column: span 6; }
+
+.bs-teaser-grid .offset {
+    border-style: dashed;
+    background: repeating-linear-gradient(135deg, var(--panel-bg) 0 3px, var(--content-bg) 3px 6px);
+}
+
+.bs-teaser-accordion {
+    display: flex;
+    justify-content: space-between;
+    padding: 2px 6px;
+    background: var(--content-bg);
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    color: var(--gray);
+    font-size: 0.625rem;
+}
+
+.bs-teaser-accordion span:first-child {
+    width: 40%;
+    height: 6px;
+    margin: auto 0;
+    background: var(--border);
+    border-radius: 3px;
+}
+
+.bs-teaser-hide {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: var(--border-radius);
+    color: var(--gray);
+}
+
+.bs-teaser-hide:hover,
+.bs-teaser-hide:focus {
+    background: var(--form-button-hover);
+    color: var(--text);
+}

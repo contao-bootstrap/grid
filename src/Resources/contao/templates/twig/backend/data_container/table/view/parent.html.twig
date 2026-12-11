@@ -1,0 +1,7 @@
+{% extends '@Contao/backend/data_container/table/view/parent.html.twig' %}
+
+{# Shows the notice about the backend view extension between the global operations and the listing. #}
+{% block listing %}
+    {{ bs_backend_view_teaser() }}
+    {{ parent() }}
+{% endblock %}

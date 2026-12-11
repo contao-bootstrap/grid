@@ -20,3 +20,9 @@ $GLOBALS['TL_LANG']['MOD']['tl_bs_grid']            = 'Grid-Definitionen';
 $GLOBALS['TL_LANG']['MSC']['bs_grid_preview_not_found'] = 'Grid-Definition nicht gefunden.';
 
 $GLOBALS['TL_LANG']['MSC']['bs_preview_inherits'] = 'erbt von %s';
+
+$GLOBALS['TL_LANG']['MSC']['bs_backend_view_teaser']['claim']  = 'Jede Bildschirmgröße im Griff';
+$GLOBALS['TL_LANG']['MSC']['bs_backend_view_teaser']['title']  = 'Grid-Größen direkt im Backend umschalten';
+$GLOBALS['TL_LANG']['MSC']['bs_backend_view_teaser']['text']   = 'Mit der Erweiterung „Backend-Ansicht“ sehen Sie schon beim Bearbeiten, wie Ihr Layout wirkt: Schalten Sie die Vorschau zwischen den Grid-Größen um, sehen Sie verschachtelte Elemente in ihren Spalten und klappen Sie Akkordeons direkt in der Liste auf.';
+$GLOBALS['TL_LANG']['MSC']['bs_backend_view_teaser']['button'] = 'Backend-Ansicht entdecken';
+$GLOBALS['TL_LANG']['MSC']['bs_backend_view_teaser']['hide']   = 'Hinweis ausblenden';

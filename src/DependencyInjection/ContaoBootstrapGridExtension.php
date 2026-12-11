@@ -10,6 +10,8 @@ use Symfony\Component\DependencyInjection\ContainerBuilder;
 use Symfony\Component\DependencyInjection\Extension\Extension;
 use Symfony\Component\DependencyInjection\Loader\YamlFileLoader;
 
+use function is_array;
+
 final class ContaoBootstrapGridExtension extends Extension
 {
     /**
@@ -26,6 +28,12 @@ final class ContaoBootstrapGridExtension extends Extension
             $config['enable_wrapper_migration'],
         );
         $container->setParameter('contao_bootstrap.grid.preview.size', $config['preview']['size']);
+
+        $bundles = $container->getParameter('kernel.bundles');
+        $container->setParameter(
+            'contao_bootstrap.grid.backend_view_installed',
+            is_array($bundles) && isset($bundles['ContaoBootstrapBackendViewBundle']),
+        );
 
         $loader = new YamlFileLoader(
             $container,

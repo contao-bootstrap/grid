@@ -15,6 +15,9 @@ Changelog
  - Add the `PreviewSizeResolver` extension point which selects the grid size shown in the preview
  - Add the bundle configuration `contao_bootstrap_grid.preview.size` which defines the grid size shown in the backend
    preview. It defaults to the theme default size
+ - Show a dismissible notice about the backend view extension in content lists with a grid, if the extension is not
+   installed. A dismissed notice reappears after one month, dismissed again after two months, the third dismissal
+   hides it for good. Since Contao 5.7 it is placed below the global operations, older versions show it as message
  - Ship the grid preview styles with the grid bundle. The column count is set per container by the CSS variable
    `--bs-preview-columns`
 

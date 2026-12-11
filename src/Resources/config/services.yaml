@@ -110,3 +110,15 @@ services:
       - '@contao_bootstrap.grid.preview.data_factory'
       - '@ContaoBootstrap\Grid\Preview\PreviewSizeResolver'
       - '@ContaoBootstrap\Core\Preview\PreviewMode'
+
+  contao_bootstrap.grid.view.backend_view_teaser:
+    class: ContaoBootstrap\Grid\View\BackendViewTeaser
+    tags:
+      - { name: kernel.reset, method: reset }
+
+  contao_bootstrap.grid.view.backend_view_teaser_extension:
+    class: ContaoBootstrap\Grid\View\BackendViewTeaserExtension
+    arguments:
+      - '@contao_bootstrap.grid.view.backend_view_teaser'
+    tags:
+      - { name: twig.extension }
