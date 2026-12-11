@@ -19,6 +19,7 @@ services:
       - '@contao_bootstrap.grid.grid_provider'
       - '@contao_bootstrap.core.helper.color_rotate'
       - '@contao_bootstrap.grid.preview.schema_builder'
+      - '@netzmacht.contao_toolkit.assets_manager'
 
   ContaoBootstrap\Grid\Component\ContentElement\GalleryElementController:
     arguments:
