@@ -53,6 +53,14 @@ services:
       - '@contao_bootstrap.environment'
       - '@netzmacht.contao_toolkit.repository_manager'
 
+  ContaoBootstrap\Grid\Listener\Doctrine\GridSizesSchemaListener:
+    arguments:
+      - '@database_connection'
+      - '@contao_bootstrap.environment'
+    tags:
+      # Has to run after the Contao schema listener which adds the tables of the DCA definitions
+      - { name: 'doctrine.event_listener', event: 'postGenerateSchema', priority: -10 }
+
   ContaoBootstrap\Grid\Listener\Hook\NewsGridListener:
     arguments:
       - '@contao_bootstrap.grid.grid_provider'
