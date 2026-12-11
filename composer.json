@@ -33,7 +33,7 @@
     "php": "^8.2",
     "ext-dom": "*",
     "ext-pdo": "*",
-    "contao-bootstrap/core": "^3.0",
+    "contao-bootstrap/core": "^3.3",
     "contao-community-alliance/meta-palettes": "^2.0",
     "contao/core-bundle": "^5.3",
     "doctrine/dbal": "^3.10 || ^4.0",
