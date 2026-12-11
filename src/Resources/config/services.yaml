@@ -98,8 +98,10 @@ services:
       - '@contao_bootstrap.grid.preview.layout_calculator'
 
   ContaoBootstrap\Grid\Preview\PreviewSizeResolver:
-    class: ContaoBootstrap\Grid\Preview\ThemeDefaultPreviewSizeResolver
+    class: ContaoBootstrap\Grid\Preview\ConfiguredPreviewSizeResolver
     public: true
+    arguments:
+      - '%contao_bootstrap.grid.preview.size%'
 
   contao_bootstrap.grid.preview.schema_builder:
     class: ContaoBootstrap\Grid\Preview\GridSchemaBuilder

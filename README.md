@@ -89,6 +89,20 @@ Afterwards you can run the migration in the Contao Manager or via CLI:
 $ php vendor/bin/contao-console contao:migrate
 ```
 
+Backend preview
+---------------
+
+The grid wrapper renders a schematic preview of its columns in the backend. By default, the preview shows the layout of
+the default grid size of the theme. To show another size, set it in `config/packages/contao_bootstrap_grid.yaml`:
+
+```yaml
+contao_bootstrap_grid:
+    preview:
+        size: md
+```
+
+If the theme does not define the configured size, the default grid size of the theme is used.
+
 Deprecated
 ----------
 

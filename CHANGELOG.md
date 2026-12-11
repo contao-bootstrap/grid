@@ -12,8 +12,9 @@ Changelog
  - Render a schematic backend preview of the grid wrapper: columns are placed per grid size, including offsets,
    and nested containers are rendered by the core preview (#87)
  - Register the grid wrapper as preview container via `#[AsPreviewContainer('bs_grid_wrapper')]`
- - Add the `PreviewSizeResolver` extension point which selects the grid size shown in the preview (defaults to the
-   theme default size)
+ - Add the `PreviewSizeResolver` extension point which selects the grid size shown in the preview
+ - Add the bundle configuration `contao_bootstrap_grid.preview.size` which defines the grid size shown in the backend
+   preview. It defaults to the theme default size
  - Ship the grid preview styles with the grid bundle. The column count is set per container by the CSS variable
    `--bs-preview-columns`
 

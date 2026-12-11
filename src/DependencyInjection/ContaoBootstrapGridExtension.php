@@ -25,6 +25,7 @@ final class ContaoBootstrapGridExtension extends Extension
             'contao_bootstrap.grid.enable_wrapper_migration',
             $config['enable_wrapper_migration'],
         );
+        $container->setParameter('contao_bootstrap.grid.preview.size', $config['preview']['size']);
 
         $loader = new YamlFileLoader(
             $container,
