@@ -30,7 +30,7 @@
     "source": "https://github.com/contao-bootstrap/grid"
   },
   "require": {
-    "php": "^8.2",
+    "php": "^8.3",
     "ext-dom": "*",
     "ext-pdo": "*",
     "contao-bootstrap/core": "^3.3",
