@@ -9,7 +9,6 @@ use ContaoBootstrap\Core\Preview\PreviewMode;
 use ContaoBootstrap\Grid\Exception\GridNotFound;
 
 use function array_keys;
-use function array_values;
 use function is_int;
 
 /**
@@ -71,7 +70,7 @@ final class GridSchemaBuilder
             'preview'             => $preview,
             'preview_size'        => $size,
             'preview_source_size' => $preview->sourceSize[$size] ?? $size,
-            'preview_cells'       => array_values($preview->layouts[$size] ?? []),
+            'preview_cells'       => $preview->layouts[$size] ?? [],
             'fragments_by_id'     => $byId,
             'preview_interactive' => $this->mode->isInteractive(),
             'preview_error'       => false,
