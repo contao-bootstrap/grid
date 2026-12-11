@@ -1,0 +1,25 @@
+{% trans_default_domain 'contao_modules' %}
+<section class="bs-teaser" aria-labelledby="bs-teaser-title">
+  <div class="bs-teaser-body">
+    <span class="bs-teaser-claim">{{ 'MSC.bs_backend_view_teaser.claim'|trans }}</span>
+    <h2 id="bs-teaser-title" class="bs-teaser-title">{{ 'MSC.bs_backend_view_teaser.title'|trans }}</h2>
+    <p class="bs-teaser-text">{{ 'MSC.bs_backend_view_teaser.text'|trans }}</p>
+    <a class="bs-teaser-button" href="https://contao-bootstrap.de/backend-ansicht.html" target="_blank" rel="noopener">{{ 'MSC.bs_backend_view_teaser.button'|trans }}</a>
+  </div>
+
+  <div class="bs-teaser-figure" aria-hidden="true">
+    <div class="bs-teaser-sizes">
+      <span>xs</span><span>sm</span><span class="active">md</span><span>lg</span><span>xl</span>
+    </div>
+    <div class="bs-teaser-grid">
+      <span class="span-6 tall"></span><span class="span-6 tall"></span>
+      <span class="span-4"></span><span class="span-2 offset"></span><span class="span-6"></span>
+    </div>
+    <div class="bs-teaser-accordion"><span></span><span>▾</span></div>
+  </div>
+
+  {% set hide_label = 'MSC.bs_backend_view_teaser.hide'|trans %}
+  <a class="bs-teaser-hide" href="{{ hide_url }}" title="{{ hide_label }}" aria-label="{{ hide_label }}" data-turbo-prefetch="false">
+    <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </a>
+</section>

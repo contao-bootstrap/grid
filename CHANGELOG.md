@@ -2,8 +2,29 @@
 Changelog
 =========
 
-[Unreleased]
-------------
+3.2.0 (2026-12-11)
+------------------
+
+[Full Changelog](https://github.com/contao-bootstrap/grid/compare/3.1.5...3.2.0)
+
+### Added
+
+ - Render a schematic backend preview of the grid wrapper: columns are placed per grid size, including offsets,
+   and nested containers are rendered by the core preview (#87)
+ - Register the grid wrapper as preview container via `#[AsPreviewContainer('bs_grid_wrapper')]`
+ - Add the `PreviewSizeResolver` extension point which selects the grid size shown in the preview
+ - Add the bundle configuration `contao_bootstrap_grid.preview.size` which defines the grid size shown in the backend
+   preview. It defaults to the theme default size
+ - Show a dismissible notice about the backend view extension in content lists with a grid, if the extension is not
+   installed. A dismissed notice reappears after one month, dismissed again after two months, the third dismissal
+   hides it for good. Since Contao 5.7 it is placed below the global operations, older versions show it as message
+ - Ship the grid preview styles with the grid bundle. The column count is set per container by the CSS variable
+   `--bs-preview-columns`
+
+### Changed
+
+ - Require PHP ^8.3 and contao-bootstrap/core ^3.3
+ - Require `doctrine/orm` for the schema listener
 
 ### Fixed
 
@@ -11,9 +32,6 @@ Changelog
    before the `tl_bs_grid` table existed. The size columns are now added to the database schema directly
    ([contao-bootstrap/bundle#23](https://github.com/contao-bootstrap/bundle/issues/23))
 
-### Changed
-
- - Require `doctrine/orm` for the schema listener
 
 3.1.5 (2026-12-08)
 ------------------

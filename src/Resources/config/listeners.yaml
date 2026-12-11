@@ -27,6 +27,23 @@ services:
       - '@netzmacht.contao_toolkit.contao.backend_user'
       - '@netzmacht.contao_toolkit.repository_manager'
 
+  contao_bootstrap.grid.listeners.dca.backend_view_teaser:
+    class: ContaoBootstrap\Grid\Listener\Dca\BackendViewTeaserListener
+    public: false
+    arguments:
+      - '@request_stack'
+      - '@database_connection'
+      - '@netzmacht.contao_toolkit.dca.manager'
+      - '@contao.csrf.token_manager'
+      - '%contao.csrf_token_name%'
+      - '@twig'
+      - '@contao.framework'
+      - '@contao_bootstrap.grid.view.backend_view_teaser'
+      - '@netzmacht.contao_toolkit.assets_manager'
+      - '%contao_bootstrap.grid.backend_view_installed%'
+      # Show the notice again 30 days after the first and 60 days after the second dismissal, hide it after the third
+      - [2592000, 5184000]
+
   contao_bootstrap.grid.listeners.dca.form:
     class: ContaoBootstrap\Grid\Listener\Dca\FormListener
     arguments:

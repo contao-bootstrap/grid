@@ -30,10 +30,10 @@
     "source": "https://github.com/contao-bootstrap/grid"
   },
   "require": {
-    "php": "^8.2",
+    "php": "^8.3",
     "ext-dom": "*",
     "ext-pdo": "*",
-    "contao-bootstrap/core": "^3.0",
+    "contao-bootstrap/core": "^3.3",
     "contao-community-alliance/meta-palettes": "^2.0",
     "contao/core-bundle": "^5.3",
     "doctrine/dbal": "^3.10 || ^4.0",
@@ -46,7 +46,9 @@
     "symfony/http-kernel": "^6.4 || ^7.4",
     "symfony/routing": "^6.4 || ^7.4",
     "symfony/security-core": "^6.4 || ^7.4",
-    "symfony/translation-contracts": "^3.0"
+    "symfony/security-csrf": "^6.4 || ^7.4",
+    "symfony/translation-contracts": "^3.0",
+    "twig/twig": "^3.21"
   },
   "require-dev": {
     "contao/manager-plugin": "^2.1",
@@ -68,6 +70,11 @@
       "ContaoBootstrap\\Grid\\": "src/"
     }
   },
+  "autoload-dev": {
+    "psr-4": {
+      "ContaoBootstrap\\Grid\\Tests\\": "tests/"
+    }
+  },
   "config": {
     "allow-plugins": {
       "contao-components/installer": true,
@@ -80,8 +87,8 @@
   },
   "extra": {
     "branch-alias": {
-      "dev-develop": "3.2.x-dev",
-      "dev-master": "3.1.x-dev",
+      "dev-develop": "3.3.x-dev",
+      "dev-master": "3.2.x-dev",
       "dev-support/2.x": "2.x-dev"
     },
     "contao-manager-plugin": "ContaoBootstrap\\Grid\\ContaoManager\\Plugin"
