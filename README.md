@@ -28,7 +28,7 @@ See [changelog](CHANGELOG.md)
 Requirements
 ------------
 
-- PHP ^8.2
+- PHP ^8.3
 - Contao ^5.3
 
 Install
@@ -75,8 +75,7 @@ Migration
 ---------
 
 To automatically migrate your grid from Start- and Stop-Wrappers to nested fragments, you have to enable the migration
-via the bundle configuration. Create or extend the file `config/packages/contao_bootstrap_grid.yaml` in your Symfony
-application:
+via the bundle configuration. Create or extend the file `config/config.yaml` of your Contao installation:
 
 ```yaml
 contao_bootstrap_grid:
@@ -88,6 +87,20 @@ Afterwards you can run the migration in the Contao Manager or via CLI:
 ```bash
 $ php vendor/bin/contao-console contao:migrate
 ```
+
+Backend preview
+---------------
+
+The grid wrapper renders a schematic preview of its columns in the backend. By default, the preview shows the layout of
+the default grid size of the theme. To show another size, set it in `config/config.yaml`:
+
+```yaml
+contao_bootstrap_grid:
+    preview:
+        size: md
+```
+
+If the theme does not define the configured size, the default grid size of the theme is used.
 
 Deprecated
 ----------

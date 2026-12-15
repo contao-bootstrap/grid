@@ -1,0 +1,20 @@
+/* The --bs-preview-* variables are defined by the core bundle (contaobootstrapcore/css/preview.css). */
+.bs-preview-grid {
+    display: grid;
+    /* The container sets its column count in --bs-preview-columns, nested grids set their own. */
+    grid-template-columns: repeat(var(--bs-preview-columns, 12), minmax(0, 1fr));
+    gap: 4px;
+    background: var(--bs-preview-bg);
+}
+
+.bs-preview-cell {
+    background: var(--bs-preview-cell-bg);
+    border: 1px solid var(--bs-preview-border);
+    padding: 4px;
+    min-width: 0;
+}
+
+.bs-preview-offset {
+    border: 1px dashed var(--bs-preview-border);
+    background: repeating-linear-gradient(45deg, var(--bs-preview-bg), var(--bs-preview-bg) 4px, var(--bs-preview-border) 4px, var(--bs-preview-border) 5px);
+}

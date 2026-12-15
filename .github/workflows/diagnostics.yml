@@ -2,7 +2,16 @@ name: Code Quality Diagnostics
 
 on:
   push:
+    branches:
+      - master
+      - develop
+      - 'support/**'
   pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
 
 permissions:
   contents: read
@@ -17,11 +26,6 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - name: '8.2'
-            php: '8.2'
-            phpcq_install: 'update'
-            phpcq_flags: ''
-            composer_install: 'update'
           - name: '8.3'
             php: '8.3'
             phpcq_install: 'update'
@@ -37,8 +41,8 @@ jobs:
             phpcq_install: 'update'
             phpcq_flags: ''
             composer_install: 'update'
-          - name: '8.2-lowest'
-            php: '8.2'
+          - name: '8.3-lowest'
+            php: '8.3'
             phpcq_install: 'update'
             phpcq_flags: ''
             composer_install: 'update --prefer-lowest'
