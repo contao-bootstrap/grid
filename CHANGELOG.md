@@ -13,6 +13,7 @@ Changelog
    and nested containers are rendered by the core preview (#87)
  - Register the grid wrapper as preview container via `#[AsPreviewContainer('bs_grid_wrapper')]`
  - Add the `PreviewSizeResolver` extension point which selects the grid size shown in the preview
+ - Wrap the content of a grid cell in the backend preview in the `cell_content` block, so it can be overridden
  - Add the bundle configuration `contao_bootstrap_grid.preview.size` which defines the grid size shown in the backend
    preview. It defaults to the theme default size
  - Show a dismissible notice about the backend view extension in content lists with a grid, if the extension is not

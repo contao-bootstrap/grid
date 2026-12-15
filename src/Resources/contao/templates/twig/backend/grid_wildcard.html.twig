@@ -27,7 +27,8 @@
         {% endif %}
         <div class="bs-preview-cell" style="grid-column: {{ cell.start }} / span {{ cell.span }}; grid-row: {{ cell.row }}">
           {% if fragments_by_id[cell.contentId] is defined %}
-            {{ bs_preview_child(fragments_by_id[cell.contentId]) }}
+            {% set fragment = fragments_by_id[cell.contentId] %}
+            {% block cell_content %}{{ bs_preview_child(fragment) }}{% endblock %}
           {% endif %}
         </div>
       {% endfor %}
